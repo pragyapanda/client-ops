@@ -49,7 +49,8 @@ Every skill has an invented input and the output it should produce in [`examples
 
 ## Why I built this
 
-<!-- TODO (Pragya): 3 to 5 sentences in your own words. Where the hours go in client delivery, and why "every PASS must be observed" became your rule. -->
+<!-- DRAFT: replace with your own words -->
+On client projects, most of my hours don't go into building the product. They go into the work around it: turning an hour of meeting talk into tickets someone can pick up, writing the weekly update, and chasing testers for proof of what they actually saw. I've seen UAT sign off rest on a spreadsheet of ticks, and a tick only tells you someone said it worked. So my rule is that every PASS must be observed: if I can't open a screenshot, log or export that shows the expected result, the case isn't passed. These skills take the repetitive parts off my plate and hold that line for me.
 
 ## Built with Claude Code
 
