@@ -1,0 +1,13 @@
+{
+  "name": "client-ops",
+  "version": "0.1.0",
+  "description": "Skills for client delivery teams: turn meetings into tickets, write weekly client updates, and produce UAT reports where every PASS is backed by evidence.",
+  "author": {
+    "name": "Pragya Panda",
+    "url": "https://github.com/pragyapanda"
+  },
+  "homepage": "https://github.com/pragyapanda/client-ops",
+  "repository": "https://github.com/pragyapanda/client-ops",
+  "license": "MIT",
+  "keywords": ["client delivery", "agency", "uat", "status report", "user stories", "jira", "linear"]
+}

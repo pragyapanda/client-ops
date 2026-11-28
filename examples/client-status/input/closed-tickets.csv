@@ -1,0 +1,7 @@
+key,title,status,resolved,assignee,story_points,last_comment
+LL-098,Set up staging environment for Ledgerleaf,Done,2026-11-12,Juno Pasternak,2,Staging live at ledgerleaf-staging
+LL-101,Receipt photo upload from mobile (iOS + Android),Done,2026-11-17,Juno Pasternak,5,Tested on iPhone 13 and Pixel 7. Max file 10MB.
+LL-104,Email manager when a claim is waiting for approval,Done,2026-11-18,Juno Pasternak,3,Uses existing SMTP relay. Template copy approved by Odile on 18 Nov call.
+LL-107,Show claim totals in claimant's home currency,Reopened,2026-11-18,Juno Pasternak,5,Reopened 19 Nov by Felix Ambergate: GBP totals over 1000 round to the wrong penny. Fix in progress.
+LL-110,Export approved claims to CSV for finance team,Done,2026-11-19,Juno Pasternak,3,Columns match the finance template Odile sent on 11 Nov.
+LL-112,Login times out on slow mobile connections,Done,2026-11-20,Felix Ambergate,2,Raised timeout and added retry. Verified on throttled 3G.

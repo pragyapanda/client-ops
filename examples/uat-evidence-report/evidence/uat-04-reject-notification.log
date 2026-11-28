@@ -1,0 +1,5 @@
+2026-11-14T11:20:09Z INFO  [api] POST /api/expenses/EXP-1047/reject user=otto.fernsby role=line_manager
+2026-11-14T11:20:09Z INFO  [workflow] EXP-1047 status SUBMITTED -> REJECTED
+2026-11-14T11:20:09Z INFO  [comments] EXP-1047 comment_id=C-311 author=otto.fernsby text="Missing itemised receipt"
+2026-11-14T11:20:10Z INFO  [notify] queued email template=expense_rejected to=wren.applebottom@puddleduck.example expense_id=EXP-1047
+2026-11-14T11:20:12Z INFO  [notify] sent email message_id=M-88412 to=wren.applebottom@puddleduck.example subject="Your expense EXP-1047 was rejected" body_includes_comment=true comment_id=C-311

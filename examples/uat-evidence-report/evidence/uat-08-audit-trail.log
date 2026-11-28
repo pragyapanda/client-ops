@@ -1,0 +1,7 @@
+Audit trail export: EXP-1042
+exported_by=otto.fernsby exported_at=2026-11-14T12:02:55Z
+
+2026-11-14T09:12:03Z  CREATED     user=wren.applebottom  status=DRAFT
+2026-11-14T09:12:04Z  SUBMITTED   user=wren.applebottom  status=DRAFT -> SUBMITTED
+2026-11-14T09:12:04Z  ASSIGNED    user=system            assignee=otto.fernsby
+2026-11-14T09:40:17Z  APPROVED    user=otto.fernsby      status=SUBMITTED -> APPROVED

@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/expenses/EXP-1042/approve",
+    "user": "otto.fernsby",
+    "role": "line_manager"
+  },
+  "response": {
+    "status_code": 200,
+    "body": {
+      "expense_id": "EXP-1042",
+      "amount": 84.50,
+      "currency": "EUR",
+      "status": "APPROVED",
+      "approved_by": "otto.fernsby",
+      "approved_at": "2026-11-14T09:40:17Z"
+    }
+  }
+}

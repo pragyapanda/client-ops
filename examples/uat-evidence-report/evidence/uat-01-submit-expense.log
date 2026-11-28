@@ -1,0 +1,6 @@
+2026-11-14T09:12:03Z INFO  [api] POST /api/expenses user=wren.applebottom role=employee
+2026-11-14T09:12:03Z INFO  [expenses] create expense_id=EXP-1042 category=taxi amount=84.50 currency=EUR
+2026-11-14T09:12:04Z INFO  [attachments] upload file=receipt-taxi.pdf size=48211 expense_id=EXP-1042 status=stored
+2026-11-14T09:12:04Z INFO  [workflow] EXP-1042 status DRAFT -> SUBMITTED
+2026-11-14T09:12:04Z INFO  [routing] EXP-1042 amount=84.50 rule=line_manager assignee=otto.fernsby
+2026-11-14T09:12:04Z INFO  [api] 201 Created expense_id=EXP-1042

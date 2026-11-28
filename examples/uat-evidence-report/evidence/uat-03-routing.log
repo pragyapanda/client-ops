@@ -1,0 +1,6 @@
+2026-11-14T10:05:41Z INFO  [api] POST /api/expenses user=wren.applebottom role=employee
+2026-11-14T10:05:41Z INFO  [expenses] create expense_id=EXP-1045 category=conference amount=6200.00 currency=EUR
+2026-11-14T10:05:42Z INFO  [workflow] EXP-1045 status DRAFT -> SUBMITTED
+2026-11-14T10:05:42Z INFO  [routing] EXP-1045 amount=6200.00 rule=line_manager assignee=otto.fernsby
+2026-11-14T10:05:42Z WARN  [routing] threshold_eur not set for tenant=puddleduck, using default rule
+2026-11-14T10:05:42Z INFO  [api] 201 Created expense_id=EXP-1045

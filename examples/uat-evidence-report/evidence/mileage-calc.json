@@ -1,0 +1,24 @@
+{
+  "request": {
+    "method": "POST",
+    "path": "/api/expenses",
+    "user": "wren.applebottom",
+    "body": {
+      "category": "mileage",
+      "distance_km": 142
+    }
+  },
+  "response": {
+    "status_code": 201,
+    "body": {
+      "expense_id": "EXP-1049",
+      "category": "mileage",
+      "distance_km": 142,
+      "rate_per_km": 0.30,
+      "amount": 42.60,
+      "currency": "EUR",
+      "status": "SUBMITTED",
+      "warnings": []
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "client-ops",
+  "owner": {
+    "name": "Pragya Panda",
+    "url": "https://github.com/pragyapanda"
+  },
+  "metadata": {
+    "description": "Claude Code skills for client delivery: meeting notes to tickets, weekly client updates, evidence backed UAT reports."
+  },
+  "plugins": [
+    {
+      "name": "client-ops",
+      "source": "./",
+      "description": "Turn meetings into tickets, write weekly client updates, and produce evidence backed UAT reports."
+    }
+  ]
+}
