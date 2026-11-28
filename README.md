@@ -2,6 +2,20 @@
 
 Claude Code skills for teams that deliver work to clients: turn meeting transcripts into tickets, write the weekly client update, and produce UAT reports where every PASS is backed by evidence.
 
+## Start here
+
+When a team builds software for a client, a lot of the week goes on paperwork around the build. Someone turns an hour of meeting talk into tickets (small tasks the team can pick up). Someone writes the weekly update for the client. Before launch, someone collects proof from UAT (user acceptance testing, where the client tries the software and signs off that it works).
+
+This repo adds three helpers to Claude Code, an AI assistant that runs on your computer. They come as one plugin (an add on you install in a couple of commands) and draft that paperwork from your own notes, transcripts and screenshots. Each one sticks to what the source material shows. A vague remark in a meeting becomes an open question, not an invented requirement, and a test only counts as passed if a screenshot or log proves it.
+
+| You give it | You get back |
+| --- | --- |
+| A meeting transcript | Tickets that say who needs what and how you'll know it's done, ready for Jira or Linear |
+| A folder of notes and closed tickets | A one page client update: done, next, risks, decisions needed |
+| A test plan and a folder of screenshots | PASS, FAIL or NOT OBSERVED for each test, plus a sign off recommendation |
+
+Who it's for: project managers, delivery leads and consultants who run client projects.
+
 <!-- TODO: 30 second GIF of meeting-to-tickets running on examples/meeting-to-tickets -->
 
 ## Install
